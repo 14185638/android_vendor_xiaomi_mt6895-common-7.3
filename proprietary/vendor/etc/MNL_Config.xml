@@ -7,30 +7,30 @@
         <format> CH:-7 to 6 </format>
         <setting>-9.06,-8.68,-6.76,-1.12,-1.38,-4.60,-1.52,0,-0.21,-0.15,-0.64,-1.15,-2.75,-3.96</setting>
     </feature>
-    
+
     <feature>GGTO
         <version>1.0</version>
         <config>1</config>
         <format> GLONASS time offset, BEIDOU time offset, GALILEO time offset, NAVIC time offset, Unit: meter </format>
         <setting>12.47,1.17,3.23,18.14</setting>
     </feature>
-    
+
     <feature>DCB
         <version>1.0</version>
         <config>1</config>
         <format>L5_DCB_GPS,L5_DCB_QZSS,L5_DCB_CNSS,L5_DCB_GALILEO</format>
         <setting>2.06,2.01,-0.4,0.91</setting>
         <format>L1C_DCB_GPS,L1C_DCB_QZSS,B1C_DCB_CNSS</format>
-        <setting>0,0,1.40</setting>        
+        <setting>0,0,1.40</setting>
     </feature>
-    
+
     <feature>L1Only
         <version>1.0</version>
         <config>1</config>
         <format>L1 only: 1</format>
         <setting>1</setting>
     </feature>
-    
+
     <feature>L5Test
         <version>1.0</version>
         <config>0</config>
@@ -43,7 +43,7 @@
         <config>0</config>
         <format>Disable B1C: 1</format>
         <setting>0</setting>
-    </feature>    
+    </feature>
 
     <feature>GLP
         <version>2.0</version>
@@ -91,9 +91,9 @@
 
     <feature>Blanking
         <version>1</version>
-        <config>1</config>
+        <config>0</config>
         <format>enable:1,disable:0</format>
-        <setting>1</setting>
+        <setting>0</setting>
     </feature>
-    
+
 </mnl_config>

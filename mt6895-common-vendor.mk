@@ -164,7 +164,6 @@ PRODUCT_PACKAGES += \
     libfile_op \
     libformatter_mtk \
     libfvaudio \
-    libged \
     libgralloc_extra \
     libhfmanager \
     libhfmanagerwrapper \
@@ -220,7 +219,6 @@ PRODUCT_PACKAGES += \
     libmtk_drvb \
     libneuralnetworks_sl_driver_mtk_prebuilt \
     libneuron_adapter_mgvi \
-    libpq_prot \
     sensors.touch.detect \
     libaudiopreprocessing_mtk \
     libdynproc \
@@ -243,7 +241,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.neuropilot.agent@1.2 \
     vendor.mediatek.hardware.nvram@1.0 \
     vendor.mediatek.hardware.nvram@1.1 \
-    vendor.mediatek.hardware.pq@2.0 \
     APUWareApusysServer \
     APUWareHmpServer \
     APUWareUtilsServer \
@@ -283,9 +280,6 @@ PRODUCT_PACKAGES += \
     android.hardware.usb@1.2-service-mediatekv2.xml \
     gnss@2.1-service.xml \
     manifest_android.hardware.drm@1.4-service.widevine.xml \
-    manifest_apuware_apusys.xml \
-    manifest_apuware_hmp.xml \
-    manifest_apuware_utils.xml \
     vendor.mediatek.hardware.neuropilot.agent@1.0-service.xml \
     conninfra_loader \
     android.hardware.drm@1.4-service.widevine \
@@ -306,7 +300,6 @@ PRODUCT_PACKAGES += \
     vendor_lib_libaiselector_so \
     vendor_lib_libdpframework_so \
     vendor_lib_libmtk_drvb_so \
-    vendor_lib_libpq_prot_so \
     vendor_lib64_hw_audio_primary_mt6895_so \
     vendor_lib64_hw_audio_r_submix_mt6895_so \
     vendor_lib64_hw_sensors_mt6895_so \
@@ -318,5 +311,4 @@ PRODUCT_PACKAGES += \
     vendor_lib64_libneuralnetworks_sl_driver_mtk_prebuilt_so \
     vendor_lib64_libneuron_adapter_mgvi_so \
     vendor_lib64_libneuron_runtime_5_so \
-    vendor_lib64_libneuron_wrapper_so \
-    vendor_lib64_libpq_prot_so
+    vendor_lib64_libneuron_wrapper_so
