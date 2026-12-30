@@ -17,10 +17,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mt6895-common/proprietary/vendor/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.neuralnetworks-shim-service-mtk.rc \
     vendor/xiaomi/mt6895-common/proprietary/vendor/etc/init/android.hardware.usb@1.2-service-mediatekv2.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.usb@1.2-service-mediatekv2.rc \
     vendor/xiaomi/mt6895-common/proprietary/vendor/etc/init/netdagent.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/netdagent.rc \
-    vendor/xiaomi/mt6895-common/proprietary/vendor/etc/init/nvram_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nvram_daemon.rc \
     vendor/xiaomi/mt6895-common/proprietary/vendor/etc/init/tetheroffloadservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tetheroffloadservice.rc \
     vendor/xiaomi/mt6895-common/proprietary/vendor/etc/init/vendor.mediatek.hardware.mmagent@1.1-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mmagent@1.1-service.rc \
-    vendor/xiaomi/mt6895-common/proprietary/vendor/etc/init/vendor.mediatek.hardware.nvram@1.1-sevice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.nvram@1.1-sevice.rc \
     vendor/xiaomi/mt6895-common/proprietary/vendor/etc/mpe.conf:$(TARGET_COPY_OUT_VENDOR)/etc/mpe.conf \
     vendor/xiaomi/mt6895-common/proprietary/vendor/etc/nnapi_powerhal.json:$(TARGET_COPY_OUT_VENDOR)/etc/nnapi_powerhal.json \
     vendor/xiaomi/mt6895-common/proprietary/vendor/etc/public.libraries.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt \
@@ -77,19 +75,9 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mt6895-common/proprietary/vendor/firmware/soc7_0_ram_wmmcu_1c_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc7_0_ram_wmmcu_1c_1_hdr.bin
 
 PRODUCT_PACKAGES += \
-    android.hardware.audio.effect@6.0-impl \
-    android.hardware.audio@6.0-impl-mediatek \
-    android.hardware.audio@7.0-impl-mediatek \
-    android.hardware.audio@7.1-impl-mediatek \
-    audio.primary.mediatek \
-    audio.r_submix.mediatek \
     thermal_hal \
-    vendor.mediatek.hardware.nvram@1.1-impl \
     libJpgEncPipe \
     libMtkOmxCore \
-    libMtkSpeechEnh \
-    lib_iir \
-    lib_speech_enh \
     libadpcmdec_mtk \
     libalacdec_mtk \
     libapu_mdw \
@@ -98,45 +86,20 @@ PRODUCT_PACKAGES += \
     libapusys_edma \
     libarmnn \
     libarmnn_ndk.mtk.vndk \
-    libaudio_param_parser-vnd \
-    libaudiocompensationfilter_vendor \
-    libaudiocompensationfilterc \
-    libaudiocomponentengine_vendor \
-    libaudiocomponentenginec \
-    libaudiocustparam_vendor \
-    libaudiodcrflt_vendor \
-    libaudiofmtconv \
-    libaudioloudc \
-    libaudioprimarydevicehalifclient \
-    libaudiosmartpamtk \
-    libaudiotoolkit_vendor \
-    libaurisysdemo \
-    libbessound_hd_mtk_vendor \
-    libblisrc32_vendor \
     libbwc \
-    libccci_util \
     libcmdl \
     libcmdl_ndk.mtk.vndk \
     libcodec2_vpp_dump_mtk_yuv_plugin \
     libcodec2_vpp_gc_plugin \
     libcodec2_vpp_qt_plugin \
     libcodec2_vpp_rs_plugin \
-    libcustom_nvram \
-    libcvsd_mtk \
-    libfile_op \
     libformatter_mtk \
-    libfvaudio \
     libgralloc_extra \
     libjpeg-alpha-oal_vendor \
     libjpeg-alpha_vendor \
     libmiresample \
-    libmisound \
-    libmisoundcrossfade \
     libmispowerop \
     libmp3dec_mtk \
-    libmsbc_mtk \
-    libmtklimiter_vendor \
-    libmtkshifter_vendor \
     libmvpu_cic_ci_compiler \
     libmvpu_clc_cl_compiler \
     libmvpu_clc_mvpu_debuginfo \
@@ -154,21 +117,10 @@ PRODUCT_PACKAGES += \
     libmvpuop_mtk_cv \
     libmvpuop_mtk_nn \
     libnpagent \
-    libnvram \
-    libnvram_sec \
-    libnxp_extamp_intf \
-    libnxpsmartpaparser \
     librt_extamp_intf \
     libsensorndkbridge \
-    libspeech_enh_lib \
-    libspeechparser_vendor \
     libstagefrighthw \
     libvoiprec \
-    libvow_ap_test_aa \
-    libvow_ap_test_dd \
-    libvow_ap_test_ha \
-    libvow_ap_test_hh \
-    libvow_ap_test_nn \
     libwvhidl \
     libxlog \
     libwvdrmengine \
@@ -177,13 +129,8 @@ PRODUCT_PACKAGES += \
     libmtk_drvb \
     libneuralnetworks_sl_driver_mtk_prebuilt \
     libneuron_adapter_mgvi \
-    libaudiopreprocessing_mtk \
     libdynproc \
-    libmisoundfx \
     vendor.mediatek.hardware.apuware.utils@2.0 \
-    vendor.mediatek.hardware.audio@6.1 \
-    vendor.mediatek.hardware.audio@7.1 \
-    vendor.mediatek.hardware.audio@8.1 \
     vendor.mediatek.hardware.mmagent@1.0 \
     vendor.mediatek.hardware.mms@1.0 \
     vendor.mediatek.hardware.mms@1.1 \
@@ -196,22 +143,16 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.neuropilot.agent@1.0 \
     vendor.mediatek.hardware.neuropilot.agent@1.1 \
     vendor.mediatek.hardware.neuropilot.agent@1.2 \
-    vendor.mediatek.hardware.nvram@1.0 \
-    vendor.mediatek.hardware.nvram@1.1 \
     APUWareApusysServer \
     APUWareHmpServer \
     APUWareUtilsServer \
     android.hardware.security.keymint-V3-ndk-v34 \
-    libalsautils-v31 \
     libcodec2_hidl@1.0-v31 \
     libcodec2_hidl@1.1-v31 \
     libcodec2_hidl@1.2-v31 \
     libcodec2_hidl_plugin-v31 \
     libcodec2_soft_common-v31 \
     libcodec2_vndk-v31 \
-    libforkexecwrap \
-    libhwm \
-    libifcutils_mtk \
     libmmagent \
     libnpagent_server \
     libsfplugin_ccodec_utils-v31 \
@@ -234,17 +175,13 @@ PRODUCT_PACKAGES += \
     android.hardware.usb@1.2-service-mediatekv2 \
     tetheroffloadservice \
     vendor.mediatek.hardware.mmagent@1.1-service \
-    vendor.mediatek.hardware.nvram@1.1-service \
     mi_thermald \
-    netdagent \
-    nvram_daemon
+    netdagent
 
 PRODUCT_PACKAGES += \
     vendor_lib_libaiselector_so \
     vendor_lib_libdpframework_so \
     vendor_lib_libmtk_drvb_so \
-    vendor_lib64_hw_audio_primary_mt6895_so \
-    vendor_lib64_hw_audio_r_submix_mt6895_so \
     vendor_lib64_libaiselector_so \
     vendor_lib64_libdpframework_so \
     vendor_lib64_libmtk_drvb_so \
