@@ -80,15 +80,7 @@ PRODUCT_PACKAGES += \
     libMtkOmxCore \
     libadpcmdec_mtk \
     libalacdec_mtk \
-    libapu_mdw \
-    libapu_mdw_batch \
-    libapusys \
-    libapusys_edma \
-    libarmnn \
-    libarmnn_ndk.mtk.vndk \
     libbwc \
-    libcmdl \
-    libcmdl_ndk.mtk.vndk \
     libcodec2_vpp_dump_mtk_yuv_plugin \
     libcodec2_vpp_gc_plugin \
     libcodec2_vpp_qt_plugin \
@@ -100,23 +92,6 @@ PRODUCT_PACKAGES += \
     libmiresample \
     libmispowerop \
     libmp3dec_mtk \
-    libmvpu_cic_ci_compiler \
-    libmvpu_clc_cl_compiler \
-    libmvpu_clc_mvpu_debuginfo \
-    libmvpu_clc_mvpu_elf \
-    libmvpu_clc_mvpu_utility \
-    libmvpu_clc_vpu_isa \
-    libmvpu_config \
-    libmvpu_config_data \
-    libmvpu_engine \
-    libmvpu_engine_pub \
-    libmvpu_pattern \
-    libmvpu_pattern_pub \
-    libmvpu_runtime \
-    libmvpu_runtime_pub \
-    libmvpuop_mtk_cv \
-    libmvpuop_mtk_nn \
-    libnpagent \
     librt_extamp_intf \
     libsensorndkbridge \
     libstagefrighthw \
@@ -127,11 +102,7 @@ PRODUCT_PACKAGES += \
     libaiselector \
     libdpframework \
     libmtk_drvb \
-    libneuralnetworks_sl_driver_mtk_prebuilt \
-    libneuron_adapter_mgvi \
     libdynproc \
-    vendor.mediatek.hardware.apuware.utils@2.0 \
-    vendor.mediatek.hardware.mmagent@1.0 \
     vendor.mediatek.hardware.mms@1.0 \
     vendor.mediatek.hardware.mms@1.1 \
     vendor.mediatek.hardware.mms@1.2 \
@@ -140,12 +111,6 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mms@1.5 \
     vendor.mediatek.hardware.mms@1.6 \
     vendor.mediatek.hardware.netdagent@1.0 \
-    vendor.mediatek.hardware.neuropilot.agent@1.0 \
-    vendor.mediatek.hardware.neuropilot.agent@1.1 \
-    vendor.mediatek.hardware.neuropilot.agent@1.2 \
-    APUWareApusysServer \
-    APUWareHmpServer \
-    APUWareUtilsServer \
     android.hardware.security.keymint-V3-ndk-v34 \
     libcodec2_hidl@1.0-v31 \
     libcodec2_hidl@1.1-v31 \
@@ -153,25 +118,14 @@ PRODUCT_PACKAGES += \
     libcodec2_hidl_plugin-v31 \
     libcodec2_soft_common-v31 \
     libcodec2_vndk-v31 \
-    libmmagent \
-    libnpagent_server \
     libsfplugin_ccodec_utils-v31 \
     libstagefright_bufferqueue_helper-v35 \
-    libneuron_runtime.5 \
-    libneuron_wrapper \
-    vendor.mediatek.hardware.apuware.apusys@2.0 \
-    vendor.mediatek.hardware.apuware.apusys@2.1 \
-    vendor.mediatek.hardware.apuware.hmp@1.0 \
-    vendor.mediatek.hardware.mmagent@1.1 \
     vendor.mediatek.hardware.power@1.1 \
     vendor.mediatek.hardware.power@2.0 \
-    android.hardware.neuralnetworks-shim-service-mtk.xml \
     android.hardware.usb@1.2-service-mediatekv2.xml \
     manifest_android.hardware.drm@1.4-service.widevine.xml \
-    vendor.mediatek.hardware.neuropilot.agent@1.0-service.xml \
     conninfra_loader \
     android.hardware.drm@1.4-service.widevine \
-    android.hardware.neuralnetworks-shim-service-mtk \
     android.hardware.usb@1.2-service-mediatekv2 \
     tetheroffloadservice \
     vendor.mediatek.hardware.mmagent@1.1-service \
@@ -184,8 +138,4 @@ PRODUCT_PACKAGES += \
     vendor_lib_libmtk_drvb_so \
     vendor_lib64_libaiselector_so \
     vendor_lib64_libdpframework_so \
-    vendor_lib64_libmtk_drvb_so \
-    vendor_lib64_libneuralnetworks_sl_driver_mtk_prebuilt_so \
-    vendor_lib64_libneuron_adapter_mgvi_so \
-    vendor_lib64_libneuron_runtime_5_so \
-    vendor_lib64_libneuron_wrapper_so
+    vendor_lib64_libmtk_drvb_so
